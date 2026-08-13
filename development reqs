@@ -1,0 +1,6 @@
+Development Guiding Principles
+Need to turn files into active containers to prevent them from being passive piles of raw pixels that anyone can scrape without permission.
+Need to keep this project strictly focused on open web software and network protocol rules to allow developers to build a working software layer on standard modern CPUs right away.
+Need to handle all hardware features through a separate Abstract Hardware Layer (AHL) to keep the codebase decoupled from specific chips and allow people to focus on the media protocol without needing to understand hardware physics.
+Need to enforce a bidirectional check between the crawler and the creator's registry to block standard, unchecked data extraction before it happens.
+Need to strictly use the AGPLv3 license to close the cloud loophole and force any platform using this protocol over a network to keep their code public.
